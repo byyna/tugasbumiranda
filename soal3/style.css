@@ -1,0 +1,10 @@
+button{
+    display: block;
+    margin: 20px auto;
+    width: auto;
+    padding: 20px;
+    border: none;
+    background: #894005;
+    color: white;
+    border-radius: 8px;
+}
